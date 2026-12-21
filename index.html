@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <!--
   CODE MAP / COMMENTING GUIDE
   File purpose: Main interface for the accessibility and subtitle quality assurance tools.
@@ -101,7 +101,7 @@
             <p class="field-help" id="html-help" data-i18n="htmlHelp">Paste source code here. No content is uploaded to a server.</p>
             <div class="input-actions"><button class="button button-outline" id="html-example" type="button" data-i18n="loadHtmlExample">Load example</button><button class="button button-primary" id="run-html" type="button" data-i18n="runAudit">Run HTML check <span aria-hidden="true">→</span></button></div>
           </div>
-          <div class="results-card" aria-labelledby="html-results-title">
+          <div class="results-card" role="region" aria-labelledby="html-results-title">
             <div class="results-heading"><div><p class="eyebrow" data-i18n="reportLabel">ANALYSIS REPORT</p><h4 id="html-results-title" data-i18n="htmlResultsTitle">Your findings</h4></div><span class="result-state" id="html-state" role="status" aria-live="polite" aria-atomic="true" data-i18n="awaitingInput">AWAITING INPUT</span></div>
             <div class="empty-state" id="html-empty"><span class="empty-symbol" aria-hidden="true">⌕</span><strong data-i18n="emptyTitle">Nothing to report yet</strong><p data-i18n="emptyText">Add HTML and run the check to see findings here.</p></div>
             <div class="report-content" id="html-report" aria-live="polite" hidden></div>
@@ -119,7 +119,7 @@
             <p class="field-help" id="subtitle-help" data-i18n="subtitleHelp">Maximum file size: 2 MB. The original file is never changed.</p>
             <div class="input-actions"><button class="button button-outline" id="subtitle-example" type="button" data-i18n="loadSubtitleExample">Load example</button><button class="button button-primary" id="run-subtitles" type="button" data-i18n="validateSubtitles">Validate subtitles <span aria-hidden="true">→</span></button></div>
           </div>
-          <div class="results-card" aria-labelledby="subtitle-results-title">
+          <div class="results-card" role="region" aria-labelledby="subtitle-results-title">
             <div class="results-heading"><div><p class="eyebrow" data-i18n="reportLabel">ANALYSIS REPORT</p><h4 id="subtitle-results-title" data-i18n="subtitleResultsTitle">Validation results</h4></div><span class="result-state" id="subtitle-state" role="status" aria-live="polite" aria-atomic="true" data-i18n="awaitingInput">AWAITING INPUT</span></div>
             <div class="empty-state" id="subtitle-empty"><span class="empty-symbol" aria-hidden="true">◷</span><strong data-i18n="emptyTitle">Nothing to report yet</strong><p data-i18n="subtitleEmptyText">Add a subtitle file or paste text to inspect its timing and structure.</p></div>
             <div class="report-content" id="subtitle-report" aria-live="polite" hidden></div>
@@ -173,9 +173,7 @@
       <p class="about-license-note" data-i18n="licenseNote">License: MIT · Copyright © 2026 Marika Matalamäki. Third-party materials, if added later, remain subject to their own terms.</p>
     </section>
 
-as a legal compliance certificate.</p></div>
-    </section>
-  <!-- MAIN CONTENT ENDS. -->
+<!-- MAIN CONTENT ENDS. -->
 </main>
   <footer class="site-footer"><a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true">A<span>+</span></span><span class="brand-name">ACCESS<span>&amp; SUBTITLE</span><small>QUALITY ASSURANCE TOOLKIT</small></span></a><p data-i18n="footerNote">An open-source learning and quality assurance project.</p><div class="footer-meta"><a href="https://github.com/MarikaMatala/access-subtitle-qa-toolkit/blob/main/README.md" target="_blank" rel="noopener noreferrer" data-i18n="footerReadme">Project guide ↗</a><a href="https://github.com/MarikaMatala/access-subtitle-qa-toolkit/blob/main/docs/ROADMAP.md" target="_blank" rel="noopener noreferrer" data-i18n="footerRoadmap">Roadmap ↗</a><a href="https://github.com/MarikaMatala/access-subtitle-qa-toolkit/blob/main/docs/PHOTOSENSITIVITY-MIGRAINE-ACCESSIBILITY.md" target="_blank" rel="noopener noreferrer" data-i18n="footerAccessibility">Accessibility guidance ↗</a><a href="https://github.com/MarikaMatala/access-subtitle-qa-toolkit/blob/main/SECURITY.md" target="_blank" rel="noopener noreferrer" data-i18n="footerSecurity">Security ↗</a><a href="legal.html">Privacy &amp; copyright / Tietosuoja ja tekijänoikeudet</a><a href="https://github.com/MarikaMatala/access-subtitle-qa-toolkit" target="_blank" rel="noopener noreferrer" data-i18n="githubLink">GitHub repository ↗</a><span>© 2026 Marika Matalamäki</span><span data-i18n="footerLicense">Open source · MIT License · Original concept by Marika Matalamäki</span></div></footer>
 <!-- BODY SECTION ENDS. -->

@@ -14,8 +14,8 @@ fi:{skipToMain:"Siirry pääsisältöön",brandHome:"Access & Subtitle QA Toolki
 let language="en",lastReports={html:null,subtitle:null};
 const $=id=>document.getElementById(id);
 const t=key=>translations[language][key]||translations.en[key]||key;
-// Updates the interface language, translated text, and accessible aria-label values.
-function applyLanguage(){document.documentElement.lang=language;document.querySelectorAll("[data-i18n]").forEach(el=>{const key=el.dataset.i18n;if(translations[language][key])el.innerHTML=translations[language][key]});document.querySelectorAll("[data-i18n-aria]").forEach(el=>{const key=el.dataset.i18nAria;if(translations[language][key])el.setAttribute("aria-label",translations[language][key])});$("language-toggle").textContent=language==="en"?"FI":"EN";$("language-toggle").setAttribute("aria-label",language==="en"?"Vaihda suomen kieleen":"Switch language to English");}
+// Updates the interface language and translated text.
+function applyLanguage(){document.documentElement.lang=language;document.querySelectorAll("[data-i18n]").forEach(el=>{const key=el.dataset.i18n;if(translations[language][key])el.innerHTML=translations[language][key]});document.querySelectorAll("[data-i18n-aria]").forEach(el=>{const key=el.dataset.i18nAria;if(translations[language][key])el.setAttribute("aria-label",translations[language][key])});$("language-toggle").textContent=language==="en"?"FI":"EN";}
 $("language-toggle").addEventListener("click",()=>{language=language==="en"?"fi":"en";applyLanguage();if(lastReports.html)renderReport("html",lastReports.html);if(lastReports.subtitle)renderReport("subtitle",lastReports.subtitle)});
 // Switches between the HTML checker and subtitle tool tabs, then updates the selected tab state.
 // FUNCTION SECTION END: applyLanguage. The next section starts at the next function or at the end of the file.

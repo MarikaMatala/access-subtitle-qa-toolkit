@@ -2,55 +2,54 @@
 
 A portfolio and learning project for checking selected HTML accessibility issues and subtitle-file structure.
 
-**Live browser demo:** [Access & Subtitle QA Toolkit](https://marikamatala.github.io/access-subtitle-qa-toolkit/)
+<p>
+  <a href="https://marikamatala.github.io/access-subtitle-qa-toolkit/"><img src="https://img.shields.io/badge/Live%20Browser%20Demo-Open-8E3F27?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Open browser demo"></a>
+  <a href="https://github.com/MarikaMatala/access-subtitle-qa-toolkit/actions"><img src="https://img.shields.io/badge/GitHub%20Actions-Quality%20checks-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"></a>
+</p>
 
 > **Status:** Work in progress. The browser demo is a lightweight JavaScript implementation. It is not a complete WCAG audit and does not run the separate PHP CLI auditor or a production Java subtitle engine.
 
 ## What it does
 
-- Checks selected HTML issues, including document title and language, image alternative text, heading order, form labels and accessible names.
+- Checks selected HTML issues: document title and language, image alternative text, heading order, form labels and accessible names.
 - Checks SRT and WebVTT structure, timestamps, cue order, overlaps, empty cues and long lines.
 - Includes sample inputs, local file selection and downloadable text reports.
 - Provides Finnish and English interface content.
-- Processes pasted HTML and selected files locally in the browser; do not enter confidential or personal information in a public demo.
 
-## Modules and current boundaries
+## Components and status
 
 | Component | Status |
 |---|---|
 | Browser demo (HTML, CSS, JavaScript) | Published client-side demo |
 | PHP accessibility auditor | Separate CLI module with basic regression tests |
-| Java subtitle validator | Planned development |
-| SQL / SQLite storage | Planned development |
+| Java subtitle validator | Planned |
+| SQL / SQLite storage | Planned |
 
-Automated findings are indicative and require human review. They cannot prove that a page is fully accessible or WCAG-conformant.
+## Try the project
 
-## My role
+**Browser demo:** open the [live demo](https://marikamatala.github.io/access-subtitle-qa-toolkit/), select or paste sample HTML or subtitle content, and run the relevant check. The demo processes inputs locally in the browser; do not enter confidential or personal information.
 
-I developed the project concept and scope, implemented the PHP command-line auditor and its basic tests, built the browser demonstration, researched accessibility requirements, and maintain the documentation, test resources and GitHub Actions workflows.
+**PHP command-line auditor:** requires PHP 8.1+ with the DOM and libxml extensions. From the repository root, run:
 
-## Technology
+```bash
+php accessibility-auditor/bin/audit.php path/to/page.html
+```
 
-HTML · CSS · JavaScript · PHP · Java (planned module) · SQL / SQLite (planned) · Playwright · axe-core · GitHub Actions
+The command prints a JSON report and does not modify the input file. To run the basic tests:
 
-## Automated checks
+```bash
+cd accessibility-auditor
+php tests/run.php
+```
 
-[![Website quality checks](https://github.com/MarikaMatala/access-subtitle-qa-toolkit/actions/workflows/quality-checks.yml/badge.svg)](https://github.com/MarikaMatala/access-subtitle-qa-toolkit/actions/workflows/quality-checks.yml)
+## My role and technology
 
-GitHub Actions checks static HTML, JavaScript syntax, Node.js regression tests and local links. Browser tests use Playwright and axe-core. A separate PHP workflow checks PHP syntax and basic auditor tests. Automated checks do not replace manual keyboard, screen-reader or assistive-technology testing.
+I developed the project concept and scope, implemented the PHP command-line auditor and its basic tests, built the browser demonstration, researched accessibility requirements, and maintain the documentation and automated checks.
 
-## Development
+**Technology:** HTML, CSS, JavaScript, PHP 8.1+, DOM/libxml, Playwright, axe-core and GitHub Actions. Java and SQL/SQLite are planned modules.
 
-The repository includes separate modules and documentation:
+## Quality and limitations
 
-- `accessibility-auditor/` — PHP checks
-- `subtitle-toolkit/` — planned Java validator
-- `database/` — planned SQL/SQLite storage
-- `docs/` — project and testing documentation
-- `tests/` — regression tests and synthetic resources
+GitHub Actions checks static HTML, JavaScript syntax, Node.js regression tests, local links and PHP syntax/basic tests. Browser tests use Playwright and axe-core. Automated findings are indicative and require human review; they cannot prove full WCAG conformance or replace keyboard and screen-reader testing.
 
-Check the repository's scripts and documentation for the current setup and test commands.
-
-## Privacy and licence
-
-The public browser demo processes inputs locally in the browser. Avoid submitting confidential or personal data. See [SECURITY.md](SECURITY.md) for security guidance. The project is distributed under the [MIT License](LICENSE); third-party materials remain subject to their own terms.
+See [SECURITY.md](SECURITY.md) for security guidance. The project is distributed under the [MIT License](LICENSE); third-party materials remain subject to their own terms.

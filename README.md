@@ -8,6 +8,25 @@ The original project idea, concept and direction are by **Marika Matalamäki**. 
 
 The published browser demo processes pasted HTML and selected subtitle files locally in the browser. Do not submit confidential or personal data to a public demo. Automated findings are indicative and require human review.
 
+## My role and responsibilities
+
+I am the project initiator and primary developer, responsible for taking the concept from scope and documentation into working, independently testable components. My work includes:
+
+- Defining the use cases and separating accessibility checks from subtitle-file validation.
+- Implementing the PHP command-line accessibility auditor and its basic regression tests.
+- Building the static HTML, CSS and JavaScript browser demonstration, including Finnish/English interface content, sample inputs and local report generation.
+- Planning the Java subtitle validator and SQL/SQLite storage as separate modules, while documenting that these parts are not yet complete.
+- Researching accessibility requirements and documenting the WCAG 2.2 AA target, test approach, limitations and inclusive design considerations.
+- Maintaining project documentation, test resources and GitHub Actions automation, and recording what still requires functional and manual testing.
+
+The published browser demo is a lightweight JavaScript implementation; it should not be confused with the separate PHP CLI auditor or the planned Java engine. I describe the project as work in progress and do not claim that it provides a complete WCAG audit.
+
+## Screenshots and demo
+
+- **Live browser demo:** [Access & Subtitle QA Toolkit](https://marikamatala.github.io/access-subtitle-qa-toolkit/)
+- Screenshots: the live demo is the current visual reference; a separate screenshot gallery is not currently maintained in this README.
+
+
 ## Modules
 - **Accessibility Auditor:** PHP-based checks for selected accessibility issues in supplied HTML.
 - **Subtitle Toolkit:** Java-based validator and analyzer for SRT and WebVTT subtitle files.

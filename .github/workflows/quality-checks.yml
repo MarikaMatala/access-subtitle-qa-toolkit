@@ -65,4 +65,4 @@ jobs:
             if curl --fail --silent http://127.0.0.1:4173/ >/dev/null; then break; fi
             sleep 1
           done
-          npx linkinator http://127.0.0.1:4173/ --recurse --skip "https?://|mailto:" --timeout 10000
+          npx linkinator http://127.0.0.1:4173/ --recurse --skip '^(?!http://127\.0\.0\.1:4173)' --timeout 10000

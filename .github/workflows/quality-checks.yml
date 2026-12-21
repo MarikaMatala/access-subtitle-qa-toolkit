@@ -34,6 +34,18 @@ jobs:
       - name: Validate HTML
         run: npx html-validate index.html legal.html
 
+      - name: Set up PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          extensions: dom, libxml
+          coverage: none
+
+      - name: Check PHP syntax and run CLI auditor tests
+        run: |
+          find accessibility-auditor -name "*.php" -print0 | xargs -0 -n1 php -l
+          php accessibility-auditor/tests/run.php
+
       - name: Check JavaScript syntax
         run: |
           for file in ./*.js; do

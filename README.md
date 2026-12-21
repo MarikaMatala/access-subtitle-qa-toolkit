@@ -55,6 +55,13 @@ The browser implementation is a lightweight JavaScript demonstration. It does **
 ## Status
 **Early development.** The PHP command-line auditor and its basic regression tests are available as a separate module. The browser interface is published as a client-side demo. The Java subtitle module and database remain planned development work. Functional, responsive, keyboard and assistive-technology testing of the browser interface is still required.
 
+
+## Automated checks
+
+[![Website quality checks](https://github.com/MarikaMatala/access-subtitle-qa-toolkit/actions/workflows/quality-checks.yml/badge.svg)](https://github.com/MarikaMatala/access-subtitle-qa-toolkit/actions/workflows/quality-checks.yml)
+
+GitHub Actions validates the static HTML, checks JavaScript syntax, runs the Node.js regression suite, and checks local website links. Playwright exercises the HTML and subtitle demo flows in Chromium, while axe-core checks selected WCAG-related accessibility rules. The separate PHP workflow checks PHP syntax and the PHP auditor's basic tests. Automated accessibility results do not replace manual evaluation or assistive-technology testing.
+
 ## Technology
 
 | Area | Technology |

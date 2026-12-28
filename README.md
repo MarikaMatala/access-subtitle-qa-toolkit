@@ -7,7 +7,7 @@ A portfolio and learning project for checking selected HTML accessibility issues
   <a href="https://github.com/MarikaMatala/access-subtitle-qa-toolkit/actions"><img src="https://img.shields.io/badge/GitHub%20Actions-Quality%20checks-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"></a>
 </p>
 
-> **Status:** Work in progress. The browser demo is a lightweight JavaScript implementation. It is not a complete WCAG audit and does not run the separate PHP CLI auditor or a production Java subtitle engine.
+> The browser demo is a lightweight JavaScript implementation, not a complete WCAG audit. The PHP command-line auditor is a separate tool.
 
 ## What it does
 
@@ -22,8 +22,6 @@ A portfolio and learning project for checking selected HTML accessibility issues
 |---|---|
 | Browser demo (HTML, CSS, JavaScript) | Published client-side demo |
 | PHP accessibility auditor | Separate CLI module with basic regression tests |
-| Java subtitle validator | Planned |
-| SQL / SQLite storage | Planned |
 
 ## Try the project
 
@@ -46,7 +44,7 @@ php tests/run.php
 
 I developed the project concept and scope, implemented the PHP command-line auditor and its basic tests, built the browser demonstration, researched accessibility requirements, and maintain the documentation and automated checks.
 
-**Technology:** HTML, CSS, JavaScript, PHP 8.1+, DOM/libxml, Playwright, axe-core and GitHub Actions. Java and SQL/SQLite are planned modules.
+**Technology:** HTML, CSS, JavaScript, PHP 8.1+, DOM/libxml, Playwright, axe-core and GitHub Actions.
 
 ## Quality and limitations
 

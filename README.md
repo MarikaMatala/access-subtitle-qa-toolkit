@@ -50,4 +50,4 @@ I developed the project concept and scope, implemented the PHP command-line audi
 
 GitHub Actions checks static HTML, JavaScript syntax, Node.js regression tests, local links and PHP syntax/basic tests. Browser tests use Playwright and axe-core. Automated findings are indicative and require human review; they cannot prove full WCAG conformance or replace keyboard and screen-reader testing.
 
-See [SECURITY.md](SECURITY.md) for security guidance. The project is distributed under the [MIT License](LICENSE); third-party materials remain subject to their own terms.
+See the [project roadmap](ROADMAP.md) for implemented milestones, design rationale and possible next directions. The [changelog](CHANGELOG.md) records repository changes. See [SECURITY.md](SECURITY.md) for security guidance. The project is distributed under the [MIT License](LICENSE); third-party materials remain subject to their own terms.

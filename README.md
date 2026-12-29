@@ -9,6 +9,11 @@ A portfolio and learning project for checking selected HTML accessibility issues
 
 > The browser demo is a lightweight JavaScript implementation, not a complete WCAG audit. The PHP command-line auditor is a separate tool.
 
+
+## Architecture
+
+See [ARCHITECTURE.md](ARCHITECTURE.md) for a Mermaid architecture diagram, component map and data-flow notes.
+
 ## What it does
 
 - Checks selected HTML issues: document title and language, image alternative text, heading order, form labels and accessible names.

@@ -16,7 +16,24 @@ flowchart TD
   DOM --> Rules["Selected accessibility rules"]
   Rules --> JSON["JSON report"]
   Tests["Node / PHP / browser tests"] --> CI["GitHub Actions quality checks"]
+  click Browser "https://github.com/MarikaMatala/access-subtitle-qa-toolkit/blob/main/app.js" "Open app.js" _blank
+  click A11y "https://github.com/MarikaMatala/access-subtitle-qa-toolkit/blob/main/app.js" "Open app.js" _blank
+  click Subtitle "https://github.com/MarikaMatala/access-subtitle-qa-toolkit/blob/main/app.js" "Open app.js" _blank
+  click SRT "https://github.com/MarikaMatala/access-subtitle-qa-toolkit/blob/main/subtitle-srt.js" "Open subtitle-srt.js" _blank
+  click VTT "https://github.com/MarikaMatala/access-subtitle-qa-toolkit/blob/main/subtitle-vtt.js" "Open subtitle-vtt.js" _blank
+  click Overlap "https://github.com/MarikaMatala/access-subtitle-qa-toolkit/blob/main/subtitle-overlap.js" "Open subtitle-overlap.js" _blank
+  click Report "https://github.com/MarikaMatala/access-subtitle-qa-toolkit/blob/main/app.js" "Open app.js" _blank
+  click PHPCLI "https://github.com/MarikaMatala/access-subtitle-qa-toolkit/blob/main/accessibility-auditor/bin/audit.php" "Open accessibility-auditor/bin/audit.php" _blank
+  click DOM "https://github.com/MarikaMatala/access-subtitle-qa-toolkit/tree/main/accessibility-auditor/src/" "Open accessibility-auditor/src/" _blank
+  click Rules "https://github.com/MarikaMatala/access-subtitle-qa-toolkit/tree/main/accessibility-auditor/src/" "Open accessibility-auditor/src/" _blank
+  click JSON "https://github.com/MarikaMatala/access-subtitle-qa-toolkit/blob/main/accessibility-auditor/bin/audit.php" "Open accessibility-auditor/bin/audit.php" _blank
+  click Tests "https://github.com/MarikaMatala/access-subtitle-qa-toolkit/tree/main/tests/" "Open tests/" _blank
+  click CI "https://github.com/MarikaMatala/access-subtitle-qa-toolkit/tree/main/.github/workflows/" "Open .github/workflows/" _blank
 ```
+
+## Interactive diagram
+
+Select a diagram node to open its corresponding source file, folder or project page in GitHub. Links open in a new tab.
 
 ## Component map
 
